@@ -4,7 +4,7 @@
 
 <div align="left">
 
-[![Status](https://img.shields.io/badge/Status-Active-407a50?style=for-the-badge&labelColor=1a1a1a&logoColor=white)]()
+[![Status](https://img.shields.io/badge/Status-Active-fb923c?style=for-the-badge&labelColor=161616&logoColor=white)]()
 
 </div>
 
